@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-replies.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-replies.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Lara-zeus Replies Add the ability to associate comments to your FilamentPHP app.</h4>
