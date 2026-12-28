@@ -11,7 +11,7 @@
                     <div class="prose dark:prose-invert px-3 py-2 @if($isOwner) !rounded-br-none bg-primary-50 dark:bg-primary-600 text-gray-600 dark:text-gray-100 @else !rounded-bl-none bg-gray-200 dark:bg-gray-600 text-gray-600 dark:text-gray-100 @endif rounded-2xl">
                         {!!
                             (new \Illuminate\Support\HtmlString(
-                                str(strip_tags($comment->comment))
+                                str(is_string($comment->comment) ? strip_tags($comment->comment) : '')
                                     ->replace(['prompt(','eval(','&lt;script','<script'],'')
                                     ->markdown()
                             ))->toHtml();
