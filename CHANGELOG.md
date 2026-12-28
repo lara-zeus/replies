@@ -2,11 +2,22 @@
 
 All notable changes to `Replies` will be documented in this file
 
+## 3.1.2 - 2026-12-28
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/replies/pull/21
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/replies/pull/20
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/replies/pull/19
+* fix: guard strip_tags() in replies view against non-string comment by @atmonshi in https://github.com/lara-zeus/replies/pull/22
+
+**Full Changelog**: https://github.com/lara-zeus/replies/compare/3.1.1...3.1.2
+
 ## 3.1.1 - 2026-12-09
 
 ### What's Changed
 
-* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/replies/pull/17
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/lara-zeus/replies/pull/17
 
 **Full Changelog**: https://github.com/lara-zeus/replies/compare/3.1.0...3.1.1
 
