@@ -2,6 +2,15 @@
 
 All notable changes to `Replies` will be documented in this file
 
+## 3.1.3 - 2026-12-31
+
+### What's Changed
+
+* Bump shivammathur/setup-php from 2.40.0 to 2.41.0 by @dependabot\[bot\] in https://github.com/lara-zeus/replies/pull/23
+* fix: add Arabic and Indonesian translations and localize dates by @atmonshi in https://github.com/lara-zeus/replies/pull/24
+
+**Full Changelog**: https://github.com/lara-zeus/replies/compare/3.1.2...3.1.3
+
 ## 3.1.2 - 2026-12-28
 
 ### What's Changed
